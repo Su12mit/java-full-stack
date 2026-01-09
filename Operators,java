@@ -1,0 +1,16 @@
+/*
+  Problem Statement
+ Write a Java program that:
+  => Takes two integers a and b 
+     1. Uses arithmetic operators to calculate:
+        Sum, Difference, Product, Division, Modulus
+
+     2. Uses relational operators to compare a and b : (< , >, <=, >=, !=, ==)
+
+     3. Uses logical operators to check how many stages you have completed (child, young, middle or old) by accepting age : (&&, ||)
+
+     4. Uses increment & decrement operators to modify values and display results : (++x, x++, --x, x—)
+
+ */
+
+ /************************SOLUTION************************/ 
